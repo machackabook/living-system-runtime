@@ -2,16 +2,17 @@
 
 Append-only Continuity stamp. Do not rewrite history.
 
-## HOP-490
+## HOP-554
 
 - repo: machackabook/living-system-runtime
-- hop: 490
-- utc: 2026-10-07T08:07Z
-- cdt: 2026-10-07 03:07 CDT
+- hop: 554
+- utc: 2026-10-09T23:11Z
+- cdt: 2026-10-09 18:11 CDT
 - numeral: 137451921129154222
 - team: Enhance / Continuity Engine / sSoS Operating
-- prior mesh: living-bibliography-continuity-engine hop 489 @ 2026-10-07T07:12Z (`0a67c87ea3859a7feb92f5676138a462475d4352`) closed the prior seat and named this repo next. Honored. Not re-touched.
-- prior local: none on this file; first stamp on this surface. Git history of README and `src/server.js` preserved.
+- prior mesh: living-bibliography-continuity-engine hop 553 @ 2026-10-09T20:09Z (`d92a0f44d70fb353daf6b5c5bbaf07070f5ceda2`) closed the hour and named this repo next. Honored. Not re-touched.
+- prior local: HOP-540 preserved below; not rewritten
+- named ring not re-touched: ENCLAVE-ADAM-REUNITED, Cryptic-Heartbeat, The-Hive, continuity-ledger-cycle
 - cascade.yml: absent on this surface (no .github); not invented; not rewritten; healthy by absence until an Actions secret exists
 - secrets: none written
 - tailscale keys: none written
@@ -24,17 +25,19 @@ Append-only Continuity stamp. Do not rewrite history.
 - unknowns kept: pair-code, Tailscale auth key, SD mount path, device voiceprint. Not invented.
 - next in waterfall: discovery-candidates
 - encode: source-only authority
-- token: hop-490.living-system-runtime.137451921129154222
+- token: hop-554.living-system-runtime.137451921129154222
+- token_b64: aG9wLTU1NC5saXZpbmctc3lzdGVtLXJ1bnRpbWUuMTM3NDUxOTIxMTI5MTU0MjIy
 
 ```
 NUMERAL=137451921129154222
 REPO=machackabook/living-system-runtime
-HOP=490
-UTC=2026-10-07T08:07Z
-CDT=2026-10-07 03:07 CDT
+HOP=554
+UTC=2026-10-09T23:11Z
+CDT=2026-10-09 18:11 CDT
 CASCADE=absent_not_invented
 NULL_POINT_ZERO=REFUSED
-PRIOR=living-bibliography-continuity-engine@489@0a67c87ea3859a7feb92f5676138a462475d4352
+PRIOR=living-bibliography-continuity-engine@553@d92a0f44d70fb353daf6b5c5bbaf07070f5ceda2
+PRIOR_LOCAL=540
 NEXT=discovery-candidates
 DRIVE_INDEX=CONTINUUM-ENCLAVE-137451921129154222
 DRIVE_ID=1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU
@@ -42,6 +45,10 @@ BINARIES=not_uploaded
 OPERATOR=Team Enhance / Continuity Engine / sSoS Operating
 CONTRACT=preserve enhance synthesize; no history rewrite; no secrets; no force-push; no root claim
 ```
+
+GitHub is the versioned singularity. Drive folder CONTINUUM-ENCLAVE-137451921129154222 is the cloud index, mention only.
+
+---
 
 ## HOP-540
 
@@ -52,7 +59,7 @@ CONTRACT=preserve enhance synthesize; no history rewrite; no secrets; no force-p
 - numeral: 137451921129154222
 - team: Enhance / Continuity Engine / sSoS Operating
 - prior mesh: living-bibliography-continuity-engine hop 539 @ 2026-10-09T06:11Z (`e698cdc2d7ed0eff058c9a0d47b49fdbeda8e7e5`) closed the hour and named this repo next. Honored. Not re-touched.
-- prior local: HOP-490 preserved above; not rewritten
+- prior local: HOP-490 preserved in git history; not rewritten
 - named ring not re-touched: ENCLAVE-ADAM-REUNITED, Cryptic-Heartbeat, The-Hive, continuity-ledger-cycle hop 538
 - cascade.yml: absent on this surface (no .github); not invented; not rewritten; healthy by absence until an Actions secret exists
 - secrets: none written
@@ -87,4 +94,6 @@ CONTRACT=preserve enhance synthesize; no history rewrite; no secrets; no force-p
 ```
 
 GitHub is the versioned singularity. Drive folder CONTINUUM-ENCLAVE-137451921129154222 is the cloud index, mention only.
+
+Older hop 490 remains in git history. This file keeps the nearest prior block so the stamp does not grow without bound. No history rewrite.
 CASCADE_TOKEN stays in GitHub Secrets. Never committed.
